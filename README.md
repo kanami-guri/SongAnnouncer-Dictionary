@@ -1,2 +1,2 @@
 # SongAnnouncer-Dictionary
-Pronunciation dictionary for SongAnnouncer
+SongAnnouncerで使用する読み辞書の配信用リポジトリです。
